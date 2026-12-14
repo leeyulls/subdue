@@ -6,3 +6,9 @@
 ```bash
 python subdue.py vault_backup.json --days 14
 ```
+
+## Need the Full Offline Subscription, Warranty & Receipt Renewal Vault ($6)?
+- **Gumroad ($6):** https://jjht7user.gumroad.com/l/prpeph
+- **Itch.io:** https://leeyullsstudio.itch.io/offline-warranty-sub-tracker
+
+License: MIT
